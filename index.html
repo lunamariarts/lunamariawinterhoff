@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LUNAMARIA | work</title>
+<meta name="description" content="Portfolio of Lunamaria, graphic designer.">
+<link rel="preload" href="assets/fonts/SligoilVF.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>
+// The big logo that docks on scroll needs the script; without it the header is the plain one.
+document.documentElement.classList.add('hero');
+// Plays the logo intro when the site is opened or refreshed, not when moving between its pages.
+(function () {
+  try {
+    var inside = document.referrer && new URL(document.referrer).origin === location.origin && location.protocol !== 'file:';
+    var nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+    if (nav && nav.type === 'reload') inside = false;
+    if (!inside && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.classList.add('intro');
+      // If the rest of the script never arrives, show the page anyway.
+      setTimeout(function () { document.documentElement.classList.remove('intro'); }, 4000);
+    }
+  } catch (e) {}
+})();
+</script>
+<noscript><style>.work-note { display: none; }</style></noscript>
+</head>
+<body>
+<header class="masthead">
+  <a class="logo" href="index.html" aria-label="Lunamaria, home"><span class="letters" aria-hidden="true"><span>L</span><span>U</span><span>N</span><span>A</span><span>M</span><span>A</span><span>R</span><span>I</span><span>A</span></span></a>
+  <nav class="nav" aria-label="Main">
+    <a href="index.html" data-label="work" aria-current="page">work</a>
+    <a href="cv.html" data-label="cv">cv</a>
+    <a href="contact.html" data-label="contact">contact</a>
+  </nav>
+</header>
+
+<main class="work" id="work">
+  <h1 class="visually-hidden">Work</h1>
+  <div data-work></div>
+  <noscript><p class="work-note" style="display:block">The work is shown with JavaScript. Please switch it on to see the projects.</p></noscript>
+</main>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/work.js"></script>
+</body>
+</html>

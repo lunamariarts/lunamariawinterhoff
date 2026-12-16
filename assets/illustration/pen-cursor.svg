@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+  <!-- Pen tool cursor for the home page drawing board. The tip, at 2,2, is the point that clicks. -->
+  <path d="M2 2c.6 3 1.300 6.300 2.500 8.800 1 .9 2.300 1.300 3.600 1.300l4-4c0-1.300-.4-2.600-1.300-3.600C8.300 3.300 5 2.600 2 2z" fill="#fff" stroke="#000" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M2 2l4.600 4.600" fill="none" stroke="#000" stroke-width="1.300" stroke-linecap="round"/>
+  <circle cx="7.300" cy="7.300" r="1.200" fill="#000"/>
+  <rect x="9.800" y="9.800" width="6.800" height="6" rx="2.200" transform="rotate(45 13.200 12.800)" fill="#000"/>
+</svg>

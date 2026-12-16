@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1400" width="1000" height="1400">
+<rect width="1000" height="1400" fill="#edf6f9"/>
+<g transform="rotate(-35 500.0 700.0)">
+<rect x="-1000" y="-1400" width="80" height="4200" fill="#22223b"/>
+<rect x="-840" y="-1400" width="80" height="4200" fill="#006d77"/>
+<rect x="-680" y="-1400" width="80" height="4200" fill="#22223b"/>
+<rect x="-520" y="-1400" width="80" height="4200" fill="#006d77"/>
+<rect x="-360" y="-1400" width="80" height="4200" fill="#22223b"/>
+<rect x="-200" y="-1400" width="80" height="4200" fill="#006d77"/>
+<rect x="-40" y="-1400" width="80" height="4200" fill="#22223b"/>
+<rect x="120" y="-1400" width="80" height="4200" fill="#006d77"/>
+<rect x="280" y="-1400" width="80" height="4200" fill="#22223b"/>
+<rect x="440" y="-1400" width="80" height="4200" fill="#006d77"/>
+<rect x="600" y="-1400" width="80" height="4200" fill="#22223b"/>
+<rect x="760" y="-1400" width="80" height="4200" fill="#006d77"/>
+<rect x="920" y="-1400" width="80" height="4200" fill="#22223b"/>
+<rect x="1080" y="-1400" width="80" height="4200" fill="#006d77"/>
+<rect x="1240" y="-1400" width="80" height="4200" fill="#22223b"/>
+<rect x="1400" y="-1400" width="80" height="4200" fill="#006d77"/>
+<rect x="1560" y="-1400" width="80" height="4200" fill="#22223b"/>
+<rect x="1720" y="-1400" width="80" height="4200" fill="#006d77"/>
+<rect x="1880" y="-1400" width="80" height="4200" fill="#22223b"/>
+</g>
+</svg>
